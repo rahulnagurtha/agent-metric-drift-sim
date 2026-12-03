@@ -1,6 +1,6 @@
 # Agent Telemetry Simulator
 
-Companion clean-room simulation for **"When Agents Call Your API, Every Downstream Metric Lies"** by Rahul Nagurtha.
+Companion clean-room simulation
 
 This script generates 100% synthetic, deterministic event streams using pure Python 3 standard library modules (zero external dependencies, zero proprietary data) to compare legacy single-ledger `COUNT(DISTINCT user_id)` / blended-SLI pipelines against a two-ledger gateway architecture (Ledger 1: Human Access; Ledger 2: Agent Fan-Out).
 
